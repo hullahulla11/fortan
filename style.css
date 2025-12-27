@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.section {
+  padding: 60px 10%;
+  color: white;
+}
+
+.purple {
+  background: #6a0dad;
+}
+
+.blue {
+  background: #1e3a8a;
+}
+
+.pink {
+  background: #ec4899;
+}
+
+.content {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.row.reverse {
+  flex-direction: row-reverse;
+}
+
+.center {
+  text-align: center;
+}
+
+img {
+  width: 280px;
+  height: auto;
+  border-radius: 15px;
+}
+
+.text h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.text p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.center-text {
+  margin-top: 25px;
+}
